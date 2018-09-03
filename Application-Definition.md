@@ -1,1 +1,1 @@
-The definition of the application
+Start Finance is a budgeting tool to help to keep track of finances, wish lists, appointments and shopping lists
