@@ -5,3 +5,7 @@ TAFESAKT: Project Owner
 BlaqkFyre: Developer
 
 Pablo: Developer
+
+Reznal: Developer
+
+*note page design in progress
