@@ -1,11 +1,11 @@
 TAFESAKT: Project Owner
 
-000316926: Group Leader, Developer
+000316926: Group Leader, Developer // Imnottheonlychris@gmail.com
 
-BlaqkFyre: Developer
+BlaqkFyre: Developer // lsm.web.contact@gmail.com
 
-Pablo: Developer
+Pablo: Developer // TBD
 
-Reznal: Developer
+Reznal: Developer // Cwilksch@gmail.com
 
 *note page design in progress
