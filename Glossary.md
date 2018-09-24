@@ -1,8 +1,8 @@
 Glossary
 
-Start Finance Application - the application being developed. <i>see Application Definition.</i><br><br>
-Contacts - see contacts_1.1<br>
-Appointments - see Appointments_1.1<br>
-ShoppingList - see ShoppingList_1.1<br>
-PersonalInfo - see personalInfo_1.1<br>
-TAFESA - The application os being built for this institution.<br>
+<b>Start Finance Application</b> - the application being developed. <i>see Application Definition.</i><br>
+<b>Contacts</b> - see contacts_1.1<br>
+<b>Appointments</b> - <i>see Appointments_1.1</i><br>
+<b>ShoppingList</b> - <i>see ShoppingList_1.1</i><br>
+<b>PersonalInfo</b> - <i>see personalInfo_1.1</i><br>
+<b>TAFESA</b> - The application os being built for this institution.<br>
