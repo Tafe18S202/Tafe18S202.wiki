@@ -1,7 +1,7 @@
 TAFESAKT: Project Owner
 <table>
 <tr>
-<td><b>UserName/Developer</b></td<td><b>Email</b></td>
+<td><b>UserName/Developer</b></td><td><b>Email</b></td>
 </tr>
 <tr>
 <td>000316926: Group Leader, Developer</td><td>Imnottheonlychris@gmail.com</td>
