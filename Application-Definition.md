@@ -1,1 +1,1 @@
-Start Finance is a budgeting tool to help to keep track of finances, wish lists, appointments and shopping lists
+Start Finance is a budgeting tool to help to keep track of finances, wish lists, appointments, contacts and shopping lists. It is developed by ITWorks for TAFESA.
